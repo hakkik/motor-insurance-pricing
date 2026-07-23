@@ -1,0 +1,1 @@
+"""Motor insurance pricing package."""

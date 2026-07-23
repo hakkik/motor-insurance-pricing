@@ -1,0 +1,5 @@
+model,aic,test_deviance,test_mae,pearson_dispersion,normalized_gini
+Poisson frequency,5744.9704,0.4506,0.1703,1.0805,
+Negative Binomial frequency,5722.5035,0.4505,0.1703,,
+Gamma severity,20119.8778,0.4741,22601.0259,0.3988,
+Pure premium,,,11304.7034,,0.3131

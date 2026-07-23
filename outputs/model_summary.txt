@@ -1,0 +1,91 @@
+POISSON FREQUENCY MODEL
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:            claim_count   No. Observations:                 9000
+Model:                            GLM   Df Residuals:                     8987
+Model Family:                 Poisson   Df Model:                           12
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -2859.5
+Date:                Thu, 23 Jul 2026   Deviance:                       4098.9
+Time:                        13:40:53   Pearson chi2:                 9.71e+03
+No. Iterations:                     6   Pseudo R-squ. (CS):            0.01514
+Covariance Type:            nonrobust                                         
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+Intercept                       -1.5999      0.315     -5.086      0.000      -2.216      -0.983
+C(region)[T.Ankara]              0.0731      0.104      0.705      0.481      -0.130       0.276
+C(region)[T.Istanbul]            0.2770      0.082      3.374      0.001       0.116       0.438
+C(region)[T.Izmir]              -0.0086      0.113     -0.076      0.940      -0.231       0.214
+C(fuel_type)[T.Diesel]           0.0327      0.075      0.439      0.661      -0.114       0.179
+C(fuel_type)[T.Hybrid]           0.1718      0.098      1.758      0.079      -0.020       0.363
+C(coverage)[T.Comprehensive]     0.0588      0.069      0.851      0.395      -0.077       0.194
+driver_age                      -0.0638      0.012     -5.360      0.000      -0.087      -0.040
+I(driver_age ** 2)               0.0006      0.000      4.678      0.000       0.000       0.001
+vehicle_age                      0.0198      0.014      1.454      0.146      -0.007       0.046
+vehicle_power_hp                 0.0039      0.001      3.384      0.001       0.002       0.006
+annual_mileage_km             1.711e-05   6.84e-06      2.502      0.012    3.71e-06    3.05e-05
+prior_claims                     0.3486      0.040      8.653      0.000       0.270       0.428
+================================================================================================
+
+NEGATIVE BINOMIAL FREQUENCY MODEL
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:            claim_count   No. Observations:                 9000
+Model:                            GLM   Df Residuals:                     8987
+Model Family:        NegativeBinomial   Df Model:                           12
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -2848.3
+Date:                Thu, 23 Jul 2026   Deviance:                       3520.4
+Time:                        13:40:53   Pearson chi2:                 8.98e+03
+No. Iterations:                     6   Pseudo R-squ. (CS):            0.01363
+Covariance Type:            nonrobust                                         
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+Intercept                       -1.6118      0.333     -4.847      0.000      -2.264      -0.960
+C(region)[T.Ankara]              0.0754      0.108      0.696      0.486      -0.137       0.288
+C(region)[T.Istanbul]            0.2791      0.086      3.241      0.001       0.110       0.448
+C(region)[T.Izmir]              -0.0044      0.118     -0.037      0.970      -0.236       0.227
+C(fuel_type)[T.Diesel]           0.0337      0.078      0.431      0.666      -0.120       0.187
+C(fuel_type)[T.Hybrid]           0.1705      0.103      1.655      0.098      -0.031       0.372
+C(coverage)[T.Comprehensive]     0.0532      0.072      0.734      0.463      -0.089       0.195
+driver_age                      -0.0631      0.013     -4.993      0.000      -0.088      -0.038
+I(driver_age ** 2)               0.0006      0.000      4.381      0.000       0.000       0.001
+vehicle_age                      0.0195      0.014      1.369      0.171      -0.008       0.048
+vehicle_power_hp                 0.0039      0.001      3.245      0.001       0.002       0.006
+annual_mileage_km             1.644e-05   7.19e-06      2.288      0.022    2.36e-06    3.05e-05
+prior_claims                     0.3473      0.044      7.903      0.000       0.261       0.433
+================================================================================================
+
+NB alpha used: 0.8328
+
+GAMMA SEVERITY MODEL
+                  Generalized Linear Model Regression Results                   
+================================================================================
+Dep. Variable:     average_claim_amount   No. Observations:                  785
+Model:                              GLM   Df Residuals:                      857
+Model Family:                     Gamma   Df Model:                           12
+Link Function:                      Log   Scale:                         0.39882
+Method:                            IRLS   Log-Likelihood:                -10047.
+Date:                  Thu, 23 Jul 2026   Deviance:                       370.55
+Time:                          13:40:53   Pearson chi2:                     342.
+No. Iterations:                      14   Pseudo R-squ. (CS):             0.1734
+Covariance Type:              nonrobust                                         
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+Intercept                       10.3710      0.199     51.999      0.000       9.980      10.762
+C(region)[T.Ankara]             -0.0963      0.066     -1.457      0.145      -0.226       0.033
+C(region)[T.Istanbul]            0.1489      0.052      2.839      0.005       0.046       0.252
+C(region)[T.Izmir]              -0.0389      0.072     -0.542      0.588      -0.180       0.102
+C(fuel_type)[T.Diesel]          -0.0116      0.048     -0.244      0.807      -0.105       0.082
+C(fuel_type)[T.Hybrid]           0.0353      0.062      0.571      0.568      -0.086       0.157
+C(coverage)[T.Comprehensive]     0.2780      0.044      6.325      0.000       0.192       0.364
+driver_age                      -0.0214      0.007     -2.855      0.004      -0.036      -0.007
+I(driver_age ** 2)               0.0002   8.52e-05      2.421      0.015    3.93e-05       0.000
+vehicle_age                      0.0046      0.009      0.541      0.589      -0.012       0.021
+vehicle_power_hp                -0.0021      0.001     -1.635      0.102      -0.005       0.000
+vehicle_value_try             1.352e-06    2.4e-07      5.630      0.000    8.81e-07    1.82e-06
+prior_claims                    -0.0103      0.026     -0.400      0.689      -0.060       0.040
+================================================================================================
